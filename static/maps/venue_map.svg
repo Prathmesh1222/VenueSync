@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100%" height="auto" style="background:#f8fafc; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;">
+  <defs>
+    <!-- Soft Glassmorphic/Apple Shadow -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.08"/>
+    </filter>
+    <filter id="shadow-sm" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.06"/>
+    </filter>
+    
+    <!-- Walkway Path Pattern for realism -->
+    <path id="walk-icon" d="M 0,-4 L 2,0 L -2,0 Z" fill="#94a3b8" />
+  </defs>
+
+  <!-- Title -->
+  <text x="600" y="30" fill="#1e293b" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0.5">Global Tech Arena Floor Plan</text>
+
+  <!-- ================= MAIN ROADS AND CORRIDORS ================= -->
+  <!-- Main Avenues -->
+  <rect x="0" y="350" width="1200" height="100" fill="#e2e8f0"/>
+  <rect x="550" y="0" width="100" height="800" fill="#e2e8f0"/>
+  
+  <!-- Dashed Main Walkway Lines -->
+  <line x1="0" y1="400" x2="1200" y2="400" stroke="#cbd5e1" stroke-width="6" stroke-dasharray="14 14"/>
+  <line x1="600" y1="0" x2="600" y2="800" stroke="#cbd5e1" stroke-width="6" stroke-dasharray="14 14"/>
+
+  <!-- Center Plaza -->
+  <circle cx="600" cy="400" r="30" fill="#ffffff" filter="url(#shadow-sm)"/>
+  <circle cx="600" cy="400" r="12" fill="#007aff"/>
+
+  <!-- ================= SECONDARY SMALL ROADS (WALKWAYS) ================= -->
+  <!-- Explicit graphic paths creating "small roads" between zones -->
+  <g stroke="#94a3b8" stroke-width="6" stroke-dasharray="6 6" fill="none" opacity="0.5" stroke-linecap="round">
+    <!-- Top Left quadrant walkways -->
+    <line x1="260" y1="50" x2="260" y2="200" />
+    <line x1="430" y1="50" x2="430" y2="200" />
+    <line x1="50" y1="210" x2="520" y2="210" />
+    
+    <!-- Top Right quadrant walkways -->
+    <line x1="940" y1="40" x2="940" y2="160" />
+    <line x1="860" y1="180" x2="860" y2="340" />
+    <line x1="660" y1="170" x2="1160" y2="170" />
+    
+    <!-- Bottom Left quadrant walkways -->
+    <line x1="260" y1="460" x2="260" y2="580" />
+    <line x1="430" y1="460" x2="430" y2="580" />
+    <line x1="50" y1="590" x2="520" y2="590" />
+    
+    <!-- Bottom Right quadrant walkways -->
+    <line x1="900" y1="460" x2="900" y2="600" />
+    <line x1="660" y1="610" x2="1160" y2="610" />
+  </g>
+
+  <!-- ================= GATES ================= -->
+  <!-- North Gate -->
+  <rect x="530" y="0" width="140" height="25" fill="#ffffff" stroke="#e2e8f0" stroke-width="2" rx="12" filter="url(#shadow-sm)"/>
+  <text x="600" y="17" fill="#007aff" font-size="12" font-weight="bold" text-anchor="middle">NORTH ENTRANCE</text>
+  
+  <!-- South Gate -->
+  <rect x="530" y="775" width="140" height="25" fill="#ffffff" stroke="#e2e8f0" stroke-width="2" rx="12" filter="url(#shadow-sm)"/>
+  <text x="600" y="792" fill="#007aff" font-size="12" font-weight="bold" text-anchor="middle">SOUTH ENTRANCE</text>
+
+  <!-- West Gate -->
+  <rect x="-10" y="350" width="35" height="100" fill="#ffffff" stroke="#e2e8f0" stroke-width="2" rx="12" filter="url(#shadow-sm)"/>
+  <text x="14" y="400" fill="#007aff" font-size="12" font-weight="bold" text-anchor="middle" transform="rotate(-90 14 400)">WEST</text>
+
+  <!-- East Gate -->
+  <rect x="1175" y="350" width="35" height="100" fill="#ffffff" stroke="#e2e8f0" stroke-width="2" rx="12" filter="url(#shadow-sm)"/>
+  <text x="1190" y="400" fill="#007aff" font-size="12" font-weight="bold" text-anchor="middle" transform="rotate(-90 1190 400)">EAST VIP</text>
+
+  <!-- ================= TOP LEFT QUADRANT ================= -->
+  <rect x="40" y="50" width="205" height="150" fill="#fef3c7" stroke="#fbbf24" stroke-width="2" rx="16" filter="url(#shadow)"/>
+  <text x="142" y="125" fill="#b45309" font-size="20" font-weight="bold" text-anchor="middle">Slice &amp; Dice Pizza</text>
+  
+  <rect x="275" y="50" width="140" height="150" fill="#ffedd5" stroke="#fdba74" stroke-width="2" rx="16" filter="url(#shadow)"/>
+  <text x="345" y="125" fill="#9a3412" font-size="18" font-weight="bold" text-anchor="middle">TechBrew</text>
+
+  <rect x="445" y="50" width="95" height="150" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2" rx="16" filter="url(#shadow)"/>
+  <text x="492" y="120" fill="#475569" font-size="22" font-weight="bold" text-anchor="middle">WC</text>
+  <text x="492" y="140" fill="#64748b" font-size="12" text-anchor="middle">North</text>
+
+  <rect x="40" y="225" width="500" height="115" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="2" rx="16" filter="url(#shadow)"/>
+  <text x="290" y="280" fill="#4338ca" font-size="22" font-weight="bold" text-anchor="middle">Breakout Room B</text>
+
+  <!-- ================= TOP RIGHT QUADRANT ================= -->
+  <rect x="660" y="40" width="265" height="120" fill="#d1fae5" stroke="#6ee7b7" stroke-width="2" rx="16" filter="url(#shadow)"/>
+  <text x="792" y="85" fill="#047857" font-size="20" font-weight="bold" text-anchor="middle">Startup Alley</text>
+  <text x="792" y="110" fill="#059669" font-size="14" text-anchor="middle">AgenticAI • CloudNative</text>
+  <text x="792" y="130" fill="#064e3b" font-size="12" font-weight="bold" text-anchor="middle">Stands 10 &amp; 11</text>
+
+  <rect x="955" y="40" width="205" height="120" fill="#fef08a" stroke="#fde047" stroke-width="2" rx="16" filter="url(#shadow)"/>
+  <text x="1057" y="100" fill="#a16207" font-size="20" font-weight="bold" text-anchor="middle">QuickBites Cart</text>
+
+  <rect x="660" y="185" width="185" height="155" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" rx="16" filter="url(#shadow)"/>
+  <text x="752" y="260" fill="#0f172a" font-size="20" font-weight="bold" text-anchor="middle">Apple Labs</text>
+  <text x="752" y="285" fill="#475569" font-size="13" font-weight="bold" text-anchor="middle">Booth A1</text>
+
+  <rect x="875" y="185" width="285" height="155" fill="#e0e7ff" stroke="#a5b4fc" stroke-width="2" rx="16" filter="url(#shadow)"/>
+  <text x="1017" y="260" fill="#4338ca" font-size="22" font-weight="bold" text-anchor="middle">Breakout Room A</text>
+
+  <!-- ================= BOTTOM LEFT QUADRANT ================= -->
+  <!-- Nvidia -->
+  <rect x="40" y="460" width="205" height="120" fill="#dcfce7" stroke="#86efac" stroke-width="2" rx="16" filter="url(#shadow)"/>
+  <text x="142" y="510" fill="#15803d" font-size="20" font-weight="bold" text-anchor="middle">Nvidia</text>
+  <text x="142" y="535" fill="#16a34a" font-size="12" text-anchor="middle">Compute Center</text>
+  <text x="142" y="555" fill="#14532d" font-size="13" font-weight="bold" text-anchor="middle">Booth N1</text>
+
+  <!-- Ramen Bytes -->
+  <rect x="275" y="460" width="140" height="120" fill="#fee2e2" stroke="#fca5a5" stroke-width="2" rx="16" filter="url(#shadow)"/>
+  <text x="345" y="525" fill="#b91c1c" font-size="18" font-weight="bold" text-anchor="middle">Ramen Bytes</text>
+
+  <!-- Medical -->
+  <rect x="445" y="460" width="95" height="120" fill="#fecaca" stroke="#f87171" stroke-width="2" rx="16" filter="url(#shadow)"/>
+  <text x="492" y="520" fill="#dc2626" font-size="32" font-weight="bold" text-anchor="middle">+</text>
+  <text x="492" y="545" fill="#b91c1c" font-size="12" text-anchor="middle">Medical</text>
+
+  <!-- Main Stage -->
+  <rect x="40" y="605" width="380" height="175" fill="#ffffff" stroke="#c7d2fe" stroke-width="4" rx="20" filter="url(#shadow)"/>
+  <rect x="60" y="625" width="340" height="135" fill="#4f46e5" rx="12"/>
+  <text x="230" y="695" fill="#ffffff" font-size="32" font-weight="bold" text-anchor="middle">MAIN STAGE</text>
+
+  <!-- South Restroom -->
+  <rect x="445" y="605" width="95" height="175" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2" rx="16" filter="url(#shadow)"/>
+  <text x="492" y="690" fill="#475569" font-size="22" font-weight="bold" text-anchor="middle">WC</text>
+  <text x="492" y="715" fill="#64748b" font-size="12" text-anchor="middle">South</text>
+
+  <!-- ================= BOTTOM RIGHT QUADRANT ================= -->
+  <!-- Microsoft -->
+  <rect x="660" y="460" width="225" height="140" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="2" rx="16" filter="url(#shadow)"/>
+  <text x="772" y="515" fill="#0369a1" font-size="22" font-weight="bold" text-anchor="middle">Microsoft</text>
+  <text x="772" y="540" fill="#0ea5e9" font-size="12" text-anchor="middle">Azure Stand</text>
+  <text x="772" y="560" fill="#082f49" font-size="13" font-weight="bold" text-anchor="middle">Booth M1</text>
+
+  <!-- Google -->
+  <rect x="915" y="460" width="245" height="140" fill="#fee2e2" stroke="#fca5a5" stroke-width="2" rx="16" filter="url(#shadow)"/>
+  <text x="1037" y="515" fill="#b91c1c" font-size="22" font-weight="bold" text-anchor="middle">Google</text>
+  <text x="1037" y="540" fill="#ef4444" font-size="12" text-anchor="middle">Enterprise Pavilion</text>
+  <text x="1037" y="560" fill="#7f1d1d" font-size="13" font-weight="bold" text-anchor="middle">Booth G1</text>
+
+  <!-- Expo Mini-Stage -->
+  <rect x="660" y="625" width="500" height="155" fill="#f3e8ff" stroke="#d8b4fe" stroke-width="2" rx="16" filter="url(#shadow)"/>
+  <text x="910" y="700" fill="#7e22ce" font-size="26" font-weight="bold" text-anchor="middle">Expo Mini-Stage</text>
+
+  <!-- Navigation Arrows Graphic overlay -->
+  <path d="M 650 400 L 880 400 Q 900 400 900 420 L 900 500" stroke="#007aff" stroke-width="5" stroke-dasharray="10 10" fill="none" stroke-linecap="round" filter="url(#shadow-sm)"/>
+  <circle cx="900" cy="500" r="6" fill="#007aff" />
+  
+  <path d="M 550 400 L 280 400 Q 260 400 260 420 L 260 595" stroke="#007aff" stroke-width="5" stroke-dasharray="10 10" fill="none" stroke-linecap="round" filter="url(#shadow-sm)"/>
+  <circle cx="260" cy="595" r="6" fill="#007aff" />
+  
+  <rect x="730" y="380" width="120" height="24" fill="#ffffff" rx="12" filter="url(#shadow-sm)"/>
+  <text x="790" y="396" fill="#007aff" font-size="12" font-weight="bold" text-anchor="middle">Path to Booths →</text>
+  
+  <rect x="330" y="380" width="140" height="24" fill="#ffffff" rx="12" filter="url(#shadow-sm)"/>
+  <text x="400" y="396" fill="#007aff" font-size="12" font-weight="bold" text-anchor="middle">← Path to Main Stage</text>
+
+</svg>

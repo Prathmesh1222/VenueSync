@@ -1,0 +1,37 @@
+{
+  "venue_info": {
+    "name": "Global Tech Arena",
+    "location": "Convention Center District",
+    "floors": ["Level 1 - Main Floor", "Level 2 - Breakout Rooms"]
+  },
+  "gates": [
+    {"id": "gate_north", "name": "North Main Entrance", "status": "open", "crowd_density": "Low", "estimated_wait_time_minutes": 2},
+    {"id": "gate_south", "name": "South Entrance", "status": "open", "crowd_density": "High", "estimated_wait_time_minutes": 15},
+    {"id": "gate_east_vip", "name": "East VIP Entry", "status": "open", "crowd_density": "Low", "estimated_wait_time_minutes": 1},
+    {"id": "gate_west", "name": "West General Entry", "status": "open", "crowd_density": "Medium", "estimated_wait_time_minutes": 8}
+  ],
+  "facilities": [
+    {"id": "food_pizza", "name": "Slice & Dice Pizza", "type": "food", "location": "Level 1, North Wing Food Court", "crowd_density": "Medium"},
+    {"id": "food_coffee_main", "name": "TechBrew Coffee Shop", "type": "food", "location": "Level 1, Center Atrium near Gates", "crowd_density": "High"},
+    {"id": "food_snack_cart", "name": "QuickBites Snack Cart", "type": "food", "location": "Level 2, North Wing near Booth 402", "crowd_density": "Low"},
+    {"id": "food_ramen", "name": "Ramen Bytes", "type": "food", "location": "Level 1, South Wing Food Court", "crowd_density": "High"},
+    {"id": "restroom_north", "name": "North Wing Restrooms", "type": "restroom", "location": "Level 1, North Wing", "crowd_density": "Low"},
+    {"id": "restroom_south", "name": "South Wing Restrooms", "type": "restroom", "location": "Level 1, South Wing", "crowd_density": "Medium"},
+    {"id": "restroom_l2", "name": "Level 2 Restrooms", "type": "restroom", "location": "Level 2, East Corridor", "crowd_density": "Low"},
+    {"id": "medical_center", "name": "First Aid & Medical Tent", "type": "medical", "location": "Level 1, West Wing Near Exits", "crowd_density": "Low"}
+  ],
+  "booths": [
+    {"id": "b_google", "name": "Google Enterprise Pavilion", "location": "Level 1, Center Floor (Booth G1)"},
+    {"id": "b_microsoft", "name": "Microsoft Azure Stand", "location": "Level 1, Center Floor (Booth M1)"},
+    {"id": "b_apple", "name": "Apple Developer Labs", "location": "Level 1, East Wing (Booth A1)"},
+    {"id": "b_nvidia", "name": "Nvidia Compute Center", "location": "Level 1, West Wing (Booth N1)"},
+    {"id": "b_startup_1", "name": "Startup: AgenticAI", "location": "Level 2, Startup Alley (Stand 10)"},
+    {"id": "b_startup_2", "name": "Startup: CloudNative", "location": "Level 2, Startup Alley (Stand 11)"}
+  ],
+  "stages": [
+    {"id": "stage_main", "name": "Main Stage", "location": "Level 1, South Hall"},
+    {"id": "stage_breakout_a", "name": "Breakout Room A", "location": "Level 2, East Corridor"},
+    {"id": "stage_breakout_b", "name": "Breakout Room B", "location": "Level 2, West Corridor"},
+    {"id": "stage_expo", "name": "Expo Mini-Stage", "location": "Level 1, Center Floor"}
+  ]
+}
